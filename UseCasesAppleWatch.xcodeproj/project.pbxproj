@@ -314,6 +314,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "UseCasesAppleWatch Watch App/UseCasesAppleWatch Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = P5F7RZ3877;
@@ -322,6 +323,7 @@
 				INFOPLIST_FILE = "UseCasesAppleWatch-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UseCasesAppleWatch;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Esse app faz coisas.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Para concluir o challenge";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -349,6 +351,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "UseCasesAppleWatch Watch App/UseCasesAppleWatch Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = P5F7RZ3877;
@@ -357,6 +360,7 @@
 				INFOPLIST_FILE = "UseCasesAppleWatch-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UseCasesAppleWatch;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Esse app faz coisas.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Para concluir o challenge";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
