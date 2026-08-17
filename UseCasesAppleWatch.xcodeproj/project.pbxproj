@@ -319,7 +319,9 @@
 				DEVELOPMENT_TEAM = P5F7RZ3877;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "UseCasesAppleWatch-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UseCasesAppleWatch;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Esse app faz coisas.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -352,7 +354,9 @@
 				DEVELOPMENT_TEAM = P5F7RZ3877;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "UseCasesAppleWatch-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = UseCasesAppleWatch;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Esse app faz coisas.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -383,6 +387,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = P5F7RZ3877;
 				INFOPLIST_KEY_CFBundleDisplayName = UseCasesAppleWatch;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = br.com.micael.UseCasesAppleWatch;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -400,6 +405,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = P5F7RZ3877;
 				INFOPLIST_KEY_CFBundleDisplayName = UseCasesAppleWatch;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = br.com.micael.UseCasesAppleWatch;
 				PRODUCT_NAME = "$(TARGET_NAME)";
